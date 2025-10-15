@@ -2,7 +2,7 @@
 
 __Mikä osion tehtävissä oli vaikeaa ja mikä helppoa? Mikä auttoi minua oppimaan? Miten selvitin esteet?__
 
-Kirjoita tähän vastauksesi
+Kirjoita tähän vastauksesii
 
 ## Osiossa käyttämäni Git-komennot
 
